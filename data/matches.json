@@ -3,7 +3,7 @@
     "widgetId": "cea3d880-eaaf-4c3f-acf7-481c305d9cbf",
     "widgetType": "club-matches",
     "widgetUrl": "https://next.fussball.de/widget/club-matches/cea3d880-eaaf-4c3f-acf7-481c305d9cbf",
-    "generatedAt": "2026-12-13T06:37:21.123Z",
+    "generatedAt": "2026-12-13T09:26:49.706Z",
     "clubName": "SKG Sprendlingen",
     "note": "Die Felder competitionName, kickoff-Texte und team.name in den Rohdaten sind von Fussball.de oft verschleiert. Für n8n und Auswertungen bitte vorrangig match.readable nutzen (Kommt von www.fussball.de/spiel/-/spiel/<id>, Klartext für Teams, Wettbewerb, Ort). Endstände sind dort teils ebenfalls geschützt; dann ggf. result / halfTimeScore oder die Rohfelder prüfen."
   },
@@ -14,40 +14,150 @@
   },
   "previousMatches": [
     {
-      "id": "0327UO1Q6K000000VS5489BTVUCVBQ5B",
+      "id": "03266H1GT8000000VS5489BUVV5UN1SE",
       "status": "acknowledged",
       "kickoff": {
-        "dateKey": "-639256094",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
+        "dateKey": "1848256739",
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
       },
       "live": false,
       "liveTickerCount": null,
       "videoCount": 0,
       "notAllocated": false,
-      "competitionName": " ​",
+      "competitionName": "",
+      "competitionBasicTypeId": "",
+      "competitionBasicTypeName": "",
+      "compoundId": "03266FM28G000001VS5489BUVV5UN1SE-G",
+      "leagueLevel": "",
+      "teamType": "​",
+      "guestTeam": {
+        "teamPermanentId": "031AQNLFQG000000VS5489BSVU0ORN69",
+        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+        "name": " ",
+        "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
+      },
+      "homeTeam": {
+        "teamPermanentId": "02MBA82L2S000000VS5489B1VV4JLPLE",
+        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG00003DVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+        "name": " ",
+        "clubId": "00ES8GN9MG00003DVV0AG08LVUPGND5I"
+      },
+      "result": {
+        "text": "",
+        "homeResult": "",
+        "guestResult": ""
+      },
+      "hasSubscription": false,
+      "venue": null,
+      "prePublished": false,
+      "readable": {
+        "sourceUrl": "https://www.fussball.de/spiel/-/spiel/03266H1GT8000000VS5489BUVV5UN1SE",
+        "pageTitle": "TSV Lämmerspiel - SKG Sprendlingen Ergebnis: C-Junioren Hallen-Kreisturnier - C-Junioren - 13.12.2026",
+        "description": "Alle Spielinfos zur Begegnung C-Junioren Hallen-Kreisturnier - 2026/2027 der Kreis Offenbach C-Junioren Hallen-Kreisturnier C-Junioren im Hessen bei FUSSBALL.DE",
+        "competition": "Hallenturnier",
+        "homeTeam": "TSV Lämmerspiel",
+        "awayTeam": "SKG Sprendlingen",
+        "venue": "Halle, SH Dreieich-Sprendlingen (Max-Eyth-Schule), Frankfurter Straße 160-166, 63303 Dreieich"
+      },
+      "links": {
+        "match": "https://next.fussball.de/spiel/-/03266H1GT8000000VS5489BUVV5UN1SE",
+        "matchLegacy": "https://www.fussball.de/spiel/-/spiel/03266H1GT8000000VS5489BUVV5UN1SE",
+        "homeTeam": "https://next.fussball.de/mannschaft/-/02MBA82L2S000000VS5489B1VV4JLPLE",
+        "guestTeam": "https://next.fussball.de/mannschaft/-/031AQNLFQG000000VS5489BSVU0ORN69"
+      }
+    },
+    {
+      "id": "03266H1GRK000000VS5489BUVV5UN1SE",
+      "status": "acknowledged",
+      "kickoff": {
+        "dateKey": "1848256739",
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
+      },
+      "live": false,
+      "liveTickerCount": null,
+      "videoCount": 0,
+      "notAllocated": false,
+      "competitionName": "",
+      "competitionBasicTypeId": "",
+      "competitionBasicTypeName": "",
+      "compoundId": "03266FM28G000001VS5489BUVV5UN1SE-G",
+      "leagueLevel": "",
+      "teamType": "​",
+      "guestTeam": {
+        "teamPermanentId": "031CEQD934000000VS5489BRVTPI24NQ",
+        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG000032VV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+        "name": "  ",
+        "clubId": "00ES8GN9MG000032VV0AG08LVUPGND5I"
+      },
+      "homeTeam": {
+        "teamPermanentId": "031AQNLFQG000000VS5489BSVU0ORN69",
+        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+        "name": " ",
+        "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
+      },
+      "result": {
+        "text": "",
+        "homeResult": "",
+        "guestResult": ""
+      },
+      "hasSubscription": false,
+      "venue": null,
+      "prePublished": false,
+      "readable": {
+        "sourceUrl": "https://www.fussball.de/spiel/-/spiel/03266H1GRK000000VS5489BUVV5UN1SE",
+        "pageTitle": "SKG Sprendlingen - Spvgg. Hainstadt 1 Ergebnis: C-Junioren Hallen-Kreisturnier - C-Junioren - 13.12.2026",
+        "description": "Alle Spielinfos zur Begegnung C-Junioren Hallen-Kreisturnier - 2026/2027 der Kreis Offenbach C-Junioren Hallen-Kreisturnier C-Junioren im Hessen bei FUSSBALL.DE",
+        "competition": "Hallenturnier",
+        "homeTeam": "SKG Sprendlingen",
+        "awayTeam": "Spvgg. Hainstadt 1",
+        "venue": "Halle, SH Dreieich-Sprendlingen (Max-Eyth-Schule), Frankfurter Straße 160-166, 63303 Dreieich"
+      },
+      "links": {
+        "match": "https://next.fussball.de/spiel/-/03266H1GRK000000VS5489BUVV5UN1SE",
+        "matchLegacy": "https://www.fussball.de/spiel/-/spiel/03266H1GRK000000VS5489BUVV5UN1SE",
+        "homeTeam": "https://next.fussball.de/mannschaft/-/031AQNLFQG000000VS5489BSVU0ORN69",
+        "guestTeam": "https://next.fussball.de/mannschaft/-/031CEQD934000000VS5489BRVTPI24NQ"
+      }
+    },
+    {
+      "id": "0327UO1Q6K000000VS5489BTVUCVBQ5B",
+      "status": "acknowledged",
+      "kickoff": {
+        "dateKey": "-639256094",
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
+      },
+      "live": false,
+      "liveTickerCount": null,
+      "videoCount": 0,
+      "notAllocated": false,
+      "competitionName": " ​",
       "competitionBasicTypeId": "",
       "competitionBasicTypeName": "",
       "compoundId": "0327UNHBDO000000VS5489BTVUCVBQ5B-G",
       "leagueLevel": "",
-      "teamType": "​",
+      "teamType": "​",
       "guestTeam": {
         "teamPermanentId": "02MGQJO130000000VS5489B1VVUB28TP",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
       },
       "homeTeam": {
         "teamPermanentId": "02TLDK4P1C000000VS5489BRVTFKGF73",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG00002KVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9MG00002KVV0AG08LVUPGND5I"
       },
       "result": {
-        "text": "",
-        "homeResult": "",
-        "guestResult": ""
+        "text": "",
+        "homeResult": "",
+        "guestResult": ""
       },
       "hasSubscription": false,
       "venue": null,
@@ -73,38 +183,38 @@
       "status": "finished",
       "kickoff": {
         "dateKey": "-639256094",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
       },
       "live": false,
       "liveTickerCount": null,
       "videoCount": 0,
       "notAllocated": false,
-      "competitionName": " ​",
+      "competitionName": " ​",
       "competitionBasicTypeId": "",
       "competitionBasicTypeName": "",
       "compoundId": "0327UNHBDO000000VS5489BTVUCVBQ5B-G",
       "leagueLevel": "",
-      "teamType": "​",
+      "teamType": "​",
       "guestTeam": {
         "teamPermanentId": "02MGQJO130000000VS5489B1VVUB28TP",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
       },
       "homeTeam": {
         "teamPermanentId": "02MJ1IDFI0000000VS5489B1VSVB9V37",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG000039VV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": "​",
+        "name": "​",
         "clubId": "00ES8GN9MG000039VV0AG08LVUPGND5I"
       },
       "result": {
-        "text": " ",
-        "homeResult": "",
-        "guestResult": "",
+        "text": " ",
+        "homeResult": "",
+        "guestResult": "",
         "specialResult": true,
-        "ratingLetter": ""
+        "ratingLetter": ""
       },
       "hasSubscription": true,
       "venue": null,
@@ -130,36 +240,36 @@
       "status": "acknowledged",
       "kickoff": {
         "dateKey": "-639256094",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
       },
       "live": false,
       "liveTickerCount": null,
       "videoCount": 0,
       "notAllocated": false,
-      "competitionName": " ​",
+      "competitionName": " ​",
       "competitionBasicTypeId": "",
       "competitionBasicTypeName": "",
       "compoundId": "0327UNHBDO000000VS5489BTVUCVBQ5B-G",
       "leagueLevel": "",
-      "teamType": "​",
+      "teamType": "​",
       "guestTeam": {
         "teamPermanentId": "02MGPHN970000000VS5489B2VSMMET75",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG00002JVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": "",
+        "name": "",
         "clubId": "00ES8GN9MG00002JVV0AG08LVUPGND5I"
       },
       "homeTeam": {
         "teamPermanentId": "02MGQJO130000000VS5489B1VVUB28TP",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
       },
       "result": {
-        "text": "",
-        "homeResult": "",
-        "guestResult": ""
+        "text": "",
+        "homeResult": "",
+        "guestResult": ""
       },
       "hasSubscription": false,
       "venue": null,
@@ -179,260 +289,42 @@
         "homeTeam": "https://next.fussball.de/mannschaft/-/02MGQJO130000000VS5489B1VVUB28TP",
         "guestTeam": "https://next.fussball.de/mannschaft/-/02MGPHN970000000VS5489B2VSMMET75"
       }
-    },
-    {
-      "id": "0327UO1Q0C000000VS5489BTVUCVBQ5B",
-      "status": "acknowledged",
-      "kickoff": {
-        "dateKey": "-639256094",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
-      },
-      "live": false,
-      "liveTickerCount": null,
-      "videoCount": 0,
-      "notAllocated": false,
-      "competitionName": " ​",
-      "competitionBasicTypeId": "",
-      "competitionBasicTypeName": "",
-      "compoundId": "0327UNHBDO000000VS5489BTVUCVBQ5B-G",
-      "leagueLevel": "",
-      "teamType": "​",
-      "guestTeam": {
-        "teamPermanentId": "02MGQJO130000000VS5489B1VVUB28TP",
-        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
-        "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
-      },
-      "homeTeam": {
-        "teamPermanentId": "02MKCAMSVC000000VS5489B2VU7T3OBS",
-        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG00002FVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": "  ",
-        "clubId": "00ES8GN9MG00002FVV0AG08LVUPGND5I"
-      },
-      "result": {
-        "text": "",
-        "homeResult": "",
-        "guestResult": ""
-      },
-      "hasSubscription": false,
-      "venue": null,
-      "prePublished": false,
-      "readable": {
-        "sourceUrl": "https://www.fussball.de/spiel/-/spiel/0327UO1Q0C000000VS5489BTVUCVBQ5B",
-        "pageTitle": "FC Germ. Bieber - SKG Sprendlingen Ergebnis: D-Junioren Hallen-Kreisturnier - D-Junioren - 12.12.2026",
-        "description": "Alle Spielinfos zur Begegnung D-Junioren Hallen-Kreisturnier - 2026/2027 der Kreis Offenbach D-Junioren Hallen-Kreisturnier D-Junioren im Hessen bei FUSSBALL.DE",
-        "competition": "HKM D-Junioren",
-        "homeTeam": "FC Germ. Bieber",
-        "awayTeam": "SKG Sprendlingen",
-        "venue": "Halle, SH Dreieich-Sprendlingen (Max-Eyth-Schule), Frankfurter Straße 160-166, 63303 Dreieich"
-      },
-      "links": {
-        "match": "https://next.fussball.de/spiel/-/0327UO1Q0C000000VS5489BTVUCVBQ5B",
-        "matchLegacy": "https://www.fussball.de/spiel/-/spiel/0327UO1Q0C000000VS5489BTVUCVBQ5B",
-        "homeTeam": "https://next.fussball.de/mannschaft/-/02MKCAMSVC000000VS5489B2VU7T3OBS",
-        "guestTeam": "https://next.fussball.de/mannschaft/-/02MGQJO130000000VS5489B1VVUB28TP"
-      }
-    },
-    {
-      "id": "0327UO1PUC000000VS5489BTVUCVBQ5B",
-      "status": "acknowledged",
-      "kickoff": {
-        "dateKey": "-639256094",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
-      },
-      "live": false,
-      "liveTickerCount": null,
-      "videoCount": 0,
-      "notAllocated": false,
-      "competitionName": " ​",
-      "competitionBasicTypeId": "",
-      "competitionBasicTypeName": "",
-      "compoundId": "0327UNHBDO000000VS5489BTVUCVBQ5B-G",
-      "leagueLevel": "",
-      "teamType": "​",
-      "guestTeam": {
-        "teamPermanentId": "02MG4FNITS000000VS5489B2VSMMET75",
-        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG00003MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ​",
-        "clubId": "00ES8GN9MG00003MVV0AG08LVUPGND5I"
-      },
-      "homeTeam": {
-        "teamPermanentId": "02MGQJO130000000VS5489B1VVUB28TP",
-        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
-        "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
-      },
-      "result": {
-        "text": "",
-        "homeResult": "",
-        "guestResult": ""
-      },
-      "hasSubscription": false,
-      "venue": null,
-      "prePublished": false,
-      "readable": {
-        "sourceUrl": "https://www.fussball.de/spiel/-/spiel/0327UO1PUC000000VS5489BTVUCVBQ5B",
-        "pageTitle": "SKG Sprendlingen - Spvgg. Neu-Isenburg Ergebnis: D-Junioren Hallen-Kreisturnier - D-Junioren - 12.12.2026",
-        "description": "Alle Spielinfos zur Begegnung D-Junioren Hallen-Kreisturnier - 2026/2027 der Kreis Offenbach D-Junioren Hallen-Kreisturnier D-Junioren im Hessen bei FUSSBALL.DE",
-        "competition": "HKM D-Junioren",
-        "homeTeam": "SKG Sprendlingen",
-        "awayTeam": "Spvgg. Neu-Isenburg",
-        "venue": "Halle, SH Dreieich-Sprendlingen (Max-Eyth-Schule), Frankfurter Straße 160-166, 63303 Dreieich"
-      },
-      "links": {
-        "match": "https://next.fussball.de/spiel/-/0327UO1PUC000000VS5489BTVUCVBQ5B",
-        "matchLegacy": "https://www.fussball.de/spiel/-/spiel/0327UO1PUC000000VS5489BTVUCVBQ5B",
-        "homeTeam": "https://next.fussball.de/mannschaft/-/02MGQJO130000000VS5489B1VVUB28TP",
-        "guestTeam": "https://next.fussball.de/mannschaft/-/02MG4FNITS000000VS5489B2VSMMET75"
-      }
     }
   ],
   "nextMatches": [
-    {
-      "id": "03266H1GRK000000VS5489BUVV5UN1SE",
-      "status": "scheduled",
-      "kickoff": {
-        "dateKey": "1848256739",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
-      },
-      "live": false,
-      "liveTickerCount": null,
-      "videoCount": 0,
-      "notAllocated": false,
-      "competitionName": "",
-      "competitionBasicTypeId": "",
-      "competitionBasicTypeName": "",
-      "compoundId": "03266FM28G000001VS5489BUVV5UN1SE-G",
-      "leagueLevel": "",
-      "teamType": "​",
-      "guestTeam": {
-        "teamPermanentId": "031CEQD934000000VS5489BRVTPI24NQ",
-        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG000032VV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": "  ",
-        "clubId": "00ES8GN9MG000032VV0AG08LVUPGND5I"
-      },
-      "homeTeam": {
-        "teamPermanentId": "031AQNLFQG000000VS5489BSVU0ORN69",
-        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
-        "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
-      },
-      "result": {
-        "text": "  ",
-        "specialResult": false
-      },
-      "hasSubscription": true,
-      "venue": null,
-      "prePublished": false,
-      "readable": {
-        "sourceUrl": "https://www.fussball.de/spiel/-/spiel/03266H1GRK000000VS5489BUVV5UN1SE",
-        "pageTitle": "SKG Sprendlingen - Spvgg. Hainstadt 1 Ergebnis: C-Junioren Hallen-Kreisturnier - C-Junioren - 13.12.2026",
-        "description": "Alle Spielinfos zur Begegnung C-Junioren Hallen-Kreisturnier - 2026/2027 der Kreis Offenbach C-Junioren Hallen-Kreisturnier C-Junioren im Hessen bei FUSSBALL.DE",
-        "competition": "Hallenturnier",
-        "homeTeam": "SKG Sprendlingen",
-        "awayTeam": "Spvgg. Hainstadt 1",
-        "venue": "Halle, SH Dreieich-Sprendlingen (Max-Eyth-Schule), Frankfurter Straße 160-166, 63303 Dreieich"
-      },
-      "links": {
-        "match": "https://next.fussball.de/spiel/-/03266H1GRK000000VS5489BUVV5UN1SE",
-        "matchLegacy": "https://www.fussball.de/spiel/-/spiel/03266H1GRK000000VS5489BUVV5UN1SE",
-        "homeTeam": "https://next.fussball.de/mannschaft/-/031AQNLFQG000000VS5489BSVU0ORN69",
-        "guestTeam": "https://next.fussball.de/mannschaft/-/031CEQD934000000VS5489BRVTPI24NQ"
-      }
-    },
-    {
-      "id": "03266H1GT8000000VS5489BUVV5UN1SE",
-      "status": "scheduled",
-      "kickoff": {
-        "dateKey": "1848256739",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
-      },
-      "live": false,
-      "liveTickerCount": null,
-      "videoCount": 0,
-      "notAllocated": false,
-      "competitionName": "",
-      "competitionBasicTypeId": "",
-      "competitionBasicTypeName": "",
-      "compoundId": "03266FM28G000001VS5489BUVV5UN1SE-G",
-      "leagueLevel": "",
-      "teamType": "​",
-      "guestTeam": {
-        "teamPermanentId": "031AQNLFQG000000VS5489BSVU0ORN69",
-        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
-        "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
-      },
-      "homeTeam": {
-        "teamPermanentId": "02MBA82L2S000000VS5489B1VV4JLPLE",
-        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG00003DVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
-        "clubId": "00ES8GN9MG00003DVV0AG08LVUPGND5I"
-      },
-      "result": {
-        "text": "  ",
-        "specialResult": false
-      },
-      "hasSubscription": true,
-      "venue": null,
-      "prePublished": false,
-      "readable": {
-        "sourceUrl": "https://www.fussball.de/spiel/-/spiel/03266H1GT8000000VS5489BUVV5UN1SE",
-        "pageTitle": "TSV Lämmerspiel - SKG Sprendlingen Ergebnis: C-Junioren Hallen-Kreisturnier - C-Junioren - 13.12.2026",
-        "description": "Alle Spielinfos zur Begegnung C-Junioren Hallen-Kreisturnier - 2026/2027 der Kreis Offenbach C-Junioren Hallen-Kreisturnier C-Junioren im Hessen bei FUSSBALL.DE",
-        "competition": "Hallenturnier",
-        "homeTeam": "TSV Lämmerspiel",
-        "awayTeam": "SKG Sprendlingen",
-        "venue": "Halle, SH Dreieich-Sprendlingen (Max-Eyth-Schule), Frankfurter Straße 160-166, 63303 Dreieich"
-      },
-      "links": {
-        "match": "https://next.fussball.de/spiel/-/03266H1GT8000000VS5489BUVV5UN1SE",
-        "matchLegacy": "https://www.fussball.de/spiel/-/spiel/03266H1GT8000000VS5489BUVV5UN1SE",
-        "homeTeam": "https://next.fussball.de/mannschaft/-/02MBA82L2S000000VS5489B1VV4JLPLE",
-        "guestTeam": "https://next.fussball.de/mannschaft/-/031AQNLFQG000000VS5489BSVU0ORN69"
-      }
-    },
     {
       "id": "03266H1GVC000000VS5489BUVV5UN1SE",
       "status": "scheduled",
       "kickoff": {
         "dateKey": "1848256739",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
       },
       "live": false,
       "liveTickerCount": null,
       "videoCount": 0,
       "notAllocated": false,
-      "competitionName": "",
+      "competitionName": "",
       "competitionBasicTypeId": "",
       "competitionBasicTypeName": "",
       "compoundId": "03266FM28G000001VS5489BUVV5UN1SE-G",
       "leagueLevel": "",
-      "teamType": "​",
+      "teamType": "​",
       "guestTeam": {
         "teamPermanentId": "02Q5EC4AJ8000000VS5489B1VTILVS2U",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U0000008VV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": "    ",
+        "name": "    ",
         "clubId": "00ES8GN9U0000008VV0AG08LVUPGND5I"
       },
       "homeTeam": {
         "teamPermanentId": "031AQNLFQG000000VS5489BSVU0ORN69",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
       },
       "result": {
-        "text": "  ",
+        "text": "  ",
         "specialResult": false
       },
       "hasSubscription": true,
@@ -459,34 +351,34 @@
       "status": "scheduled",
       "kickoff": {
         "dateKey": "1848256739",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
       },
       "live": false,
       "liveTickerCount": null,
       "videoCount": 0,
       "notAllocated": false,
-      "competitionName": "",
+      "competitionName": "",
       "competitionBasicTypeId": "",
       "competitionBasicTypeName": "",
       "compoundId": "03266FM28G000001VS5489BUVV5UN1SE-G",
       "leagueLevel": "",
-      "teamType": "​",
+      "teamType": "​",
       "guestTeam": {
         "teamPermanentId": "031AQNLFQG000000VS5489BSVU0ORN69",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
       },
       "homeTeam": {
         "teamPermanentId": "02MISFQ3OC000000VS5489B2VU7T3OBS",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG000038VV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9MG000038VV0AG08LVUPGND5I"
       },
       "result": {
-        "text": "  ",
+        "text": "  ",
         "specialResult": false
       },
       "hasSubscription": true,
@@ -513,34 +405,34 @@
       "status": "scheduled",
       "kickoff": {
         "dateKey": "1848256739",
-        "date": "",
-        "dateWithWeekday": " ",
-        "time": ""
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
       },
       "live": false,
       "liveTickerCount": null,
       "videoCount": 0,
       "notAllocated": false,
-      "competitionName": "",
+      "competitionName": "",
       "competitionBasicTypeId": "",
       "competitionBasicTypeName": "",
       "compoundId": "03266FM28G000001VS5489BUVV5UN1SE-G",
       "leagueLevel": "",
-      "teamType": "​",
+      "teamType": "​",
       "guestTeam": {
         "teamPermanentId": "02MHJ08028000000VS5489B1VVUB28TP",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9MG00002KVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9MG00002KVV0AG08LVUPGND5I"
       },
       "homeTeam": {
         "teamPermanentId": "031AQNLFQG000000VS5489BSVU0ORN69",
         "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
-        "name": " ",
+        "name": " ",
         "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
       },
       "result": {
-        "text": "  ",
+        "text": "  ",
         "specialResult": false
       },
       "hasSubscription": true,
@@ -560,6 +452,114 @@
         "matchLegacy": "https://www.fussball.de/spiel/-/spiel/03266H1H34000000VS5489BUVV5UN1SE",
         "homeTeam": "https://next.fussball.de/mannschaft/-/031AQNLFQG000000VS5489BSVU0ORN69",
         "guestTeam": "https://next.fussball.de/mannschaft/-/02MHJ08028000000VS5489B1VVUB28TP"
+      }
+    },
+    {
+      "id": "03266H1H50000000VS5489BUVV5UN1SE",
+      "status": "scheduled",
+      "kickoff": {
+        "dateKey": "1848256739",
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
+      },
+      "live": false,
+      "liveTickerCount": null,
+      "videoCount": 0,
+      "notAllocated": false,
+      "competitionName": "",
+      "competitionBasicTypeId": "",
+      "competitionBasicTypeName": "",
+      "compoundId": "03266FM28G000001VS5489BUVV5UN1SE-G",
+      "leagueLevel": "",
+      "teamType": "​",
+      "guestTeam": {
+        "teamPermanentId": "031AQNLFQG000000VS5489BSVU0ORN69",
+        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+        "name": " ",
+        "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
+      },
+      "homeTeam": {
+        "teamPermanentId": "02MG53JGG8000000VS5489B1VVUB28TP",
+        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000LVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+        "name": "  ",
+        "clubId": "00ES8GN9U000000LVV0AG08LVUPGND5I"
+      },
+      "result": {
+        "text": "  ",
+        "specialResult": false
+      },
+      "hasSubscription": true,
+      "venue": null,
+      "prePublished": false,
+      "readable": {
+        "sourceUrl": "https://www.fussball.de/spiel/-/spiel/03266H1H50000000VS5489BUVV5UN1SE",
+        "pageTitle": "FV 06 Sprendlingen - SKG Sprendlingen Ergebnis: C-Junioren Hallen-Kreisturnier - C-Junioren - 13.12.2026",
+        "description": "Alle Spielinfos zur Begegnung C-Junioren Hallen-Kreisturnier - 2026/2027 der Kreis Offenbach C-Junioren Hallen-Kreisturnier C-Junioren im Hessen bei FUSSBALL.DE",
+        "competition": "Hallenturnier",
+        "homeTeam": "FV 06 Sprendlingen",
+        "awayTeam": "SKG Sprendlingen",
+        "venue": "Halle, SH Dreieich-Sprendlingen (Max-Eyth-Schule), Frankfurter Straße 160-166, 63303 Dreieich"
+      },
+      "links": {
+        "match": "https://next.fussball.de/spiel/-/03266H1H50000000VS5489BUVV5UN1SE",
+        "matchLegacy": "https://www.fussball.de/spiel/-/spiel/03266H1H50000000VS5489BUVV5UN1SE",
+        "homeTeam": "https://next.fussball.de/mannschaft/-/02MG53JGG8000000VS5489B1VVUB28TP",
+        "guestTeam": "https://next.fussball.de/mannschaft/-/031AQNLFQG000000VS5489BSVU0ORN69"
+      }
+    },
+    {
+      "id": "0326JF2BVO000000VS5489BTVUCVBQ5B",
+      "status": "scheduled",
+      "kickoff": {
+        "dateKey": "1848256739",
+        "date": "",
+        "dateWithWeekday": " ",
+        "time": ""
+      },
+      "live": false,
+      "liveTickerCount": null,
+      "videoCount": 0,
+      "notAllocated": false,
+      "competitionName": "",
+      "competitionBasicTypeId": "",
+      "competitionBasicTypeName": "",
+      "compoundId": "0326JDQ9K0000000VS5489BTVUCVBQ5B-G",
+      "leagueLevel": "",
+      "teamType": "​",
+      "guestTeam": {
+        "teamPermanentId": "02MGQJO130000000VS5489B1VVUB28TP",
+        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9U000000MVV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+        "name": " ",
+        "clubId": "00ES8GN9U000000MVV0AG08LVUPGND5I"
+      },
+      "homeTeam": {
+        "teamPermanentId": "0318TRNPFK000000VS5489BRVVNAT1LG",
+        "clubLogoURL": "https://www.fussball.de/export.media/-/action/getLogo/id/00ES8GN9V8000040VV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+        "name": " ​",
+        "clubId": "00ES8GN9V8000040VV0AG08LVUPGND5I"
+      },
+      "result": {
+        "text": "  ",
+        "specialResult": false
+      },
+      "hasSubscription": true,
+      "venue": null,
+      "prePublished": false,
+      "readable": {
+        "sourceUrl": "https://www.fussball.de/spiel/-/spiel/0326JF2BVO000000VS5489BTVUCVBQ5B",
+        "pageTitle": "TS Ober-Roden - SKG Sprendlingen Ergebnis: D-Junioren Hallen-Vereinsturnier - D-Junioren - 13.12.2026",
+        "description": "Alle Spielinfos zur Begegnung D-Junioren Hallen-Vereinsturnier - 2026/2027 der Kreis Dieburg D-Junioren Hallen-Vereinsturnier D-Junioren im Hessen bei FUSSBALL.DE",
+        "competition": "Vereinsturnier",
+        "homeTeam": "TS Ober-Roden",
+        "awayTeam": "SKG Sprendlingen",
+        "venue": "Halle, SH Ober-Roden (Nell-Breuning), Kapellenstr. 14, 63322 Rödermark"
+      },
+      "links": {
+        "match": "https://next.fussball.de/spiel/-/0326JF2BVO000000VS5489BTVUCVBQ5B",
+        "matchLegacy": "https://www.fussball.de/spiel/-/spiel/0326JF2BVO000000VS5489BTVUCVBQ5B",
+        "homeTeam": "https://next.fussball.de/mannschaft/-/0318TRNPFK000000VS5489BRVVNAT1LG",
+        "guestTeam": "https://next.fussball.de/mannschaft/-/02MGQJO130000000VS5489B1VVUB28TP"
       }
     }
   ]
